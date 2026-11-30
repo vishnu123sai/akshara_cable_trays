@@ -3,208 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akshara Cable Trays - Premium Cable Management Solutions</title>
+    <title>Akshara Cable Trays — Industrial Cable Management Infrastructure</title>
+    <meta name="description" content="Precision-engineered Ladder Cable Trays, Perforated Trays, Cable Raceways, Junction Boxes, and Structural Supports manufactured in Hyderabad, India.">
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN & Font Awesome CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-gradient-to-r from-blue-600 to-blue-800 text-white fixed w-full top-0 z-50 shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex items-center space-x-2">
-                    <div class="text-2xl font-bold">⚡</div>
-                    <span class="text-xl font-bold">Akshara Cable Trays</span>
-                </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex space-x-8">
-                    <a href="#home" class="hover:text-blue-200 transition">Home</a>
-                    <a href="#products" class="hover:text-blue-200 transition">Products</a>
-                    <a href="#about" class="hover:text-blue-200 transition">About</a>
-                    <a href="#contact" class="hover:text-blue-200 transition">Contact</a>
-                </div>
+<body class="antialiased">
 
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1">
-                    <div class="w-6 h-0.5 bg-white"></div>
-                    <div class="w-6 h-0.5 bg-white"></div>
-                    <div class="w-6 h-0.5 bg-white"></div>
-                </button>
-            </div>
-
-            <!-- Mobile Menu -->
-            <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
-                <a href="#home" class="block hover:text-blue-200 transition py-2">Home</a>
-                <a href="#products" class="block hover:text-blue-200 transition py-2">Products</a>
-                <a href="#about" class="block hover:text-blue-200 transition py-2">About</a>
-                <a href="#contact" class="block hover:text-blue-200 transition py-2">Contact</a>
+    <!-- ==================== SOLID INDUSTRIAL NAVIGATION ==================== -->
+    <header class="infra-nav fixed top-0 inset-x-0 z-50">
+        <!-- Top Engineering Utility Strip (Desktop) -->
+        <div class="hidden md:block border-b border-white/10 bg-[#0A0E14] text-[11px] font-mono-tech text-slate-400">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between">
+                <div class="flex items-center gap-6">
+                    <span><i class="fa-solid fa-location-dot text-[#E05A1E] mr-1.5"></i>S.V.C.I.A, Medchal, Hyderabad — 500055</span>
+                    <span><i class="fa-solid fa-certificate text-[#E05A1E] mr-1.5"></i>IS 2629 &bull; ASTM A123 &bull; NEMA VE-1</span>
+                </div>
+                <div class="flex items-center gap-6">
+                    <a href="tel:+919133883496" class="hover:text-white transition"><i class="fa-solid fa-phone text-[#E05A1E] mr-1.5"></i>+91 91338 83496</a>
+                    <a href="mailto:aksharacabletrays@gmail.com" class="hover:text-white transition"><i class="fa-solid fa-envelope text-[#E05A1E] mr-1.5"></i>aksharacabletrays@gmail.com</a>
+                </div>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="pt-24 pb-20 bg-gradient-to-br from-blue-50 to-indigo-100 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
-                        Premium Cable Tray Solutions
+            <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+            <div class="nav-bar-inner flex items-center justify-between h-16">
+                <!-- Brand -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-9 h-9 rounded bg-[#E05A1E] flex items-center justify-center text-white font-display font-bold text-lg shadow-sm group-hover:bg-[#C84B14] transition">
+                        A
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg tracking-tight text-white block leading-none">
+                            AKSHARA
+                        </span>
+                        <span class="font-mono-tech text-[10px] uppercase tracking-[0.22em] text-slate-400">
+                            Cable Trays &amp; Infra
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#home" class="nav-link hover:text-white">Home</a>
+                    <a href="#products" class="nav-link hover:text-white">Product Systems</a>
+                    <a href="#finishes" class="nav-link hover:text-white">Metallurgy</a>
+                    <a href="#manufacturing" class="nav-link hover:text-white">Manufacturing</a>
+                    <a href="#contact" class="nav-link hover:text-white">RFQ &amp; Contact</a>
+                </nav>
+
+                <!-- CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#contact" class="btn-infra-primary text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded">
+                        Request BOQ Quote
+                    </a>
+                </div>
+
+                <!-- Pure-CSS Mobile Menu Button -->
+                <label for="nav-toggle" class="md:hidden cursor-pointer p-2 rounded border border-white/15 bg-white/5 flex flex-col justify-center gap-1.5 w-10 h-10 items-center" aria-label="Open menu">
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                </label>
+            </div>
+
+            <!-- Pure-CSS Mobile Drawer -->
+            <div class="mobile-drawer md:hidden border-t border-white/10">
+                <div class="py-4 space-y-1 flex flex-col text-sm font-medium">
+                    <a href="#home" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Home</a>
+                    <a href="#products" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Product Systems</a>
+                    <a href="#finishes" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Metallurgy &amp; Finishes</a>
+                    <a href="#manufacturing" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Manufacturing</a>
+                    <a href="#contact" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">RFQ &amp; Contact</a>
+                    <a href="#contact" class="mt-2 btn-infra-primary text-center font-semibold px-5 py-3 rounded">
+                        Request BOQ Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== ARCHITECTURAL INFRASTRUCTURE HERO ==================== -->
+    <section id="home" class="bg-[#0F141C] blueprint-dark text-white pt-28 md:pt-36 pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left: Authoritative Engineering Copy -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="animate-in-1 inline-flex items-center gap-2.5 px-3 py-1 rounded bg-white/5 border border-white/15">
+                        <span class="w-2 h-2 rounded-full bg-[#E05A1E]"></span>
+                        <span class="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-slate-300">
+                            Industrial Cable Management Manufacturer
+                        </span>
+                    </div>
+
+                    <h1 class="animate-in-2 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.06] text-white">
+                        Structural Cable Trays Engineered for Heavy Infrastructure.
                     </h1>
-                    <p class="text-xl text-gray-700">
-                        Akshara Cable Trays delivers innovative, durable, and reliable cable management systems for industrial and commercial applications.
+
+                    <p class="animate-in-3 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+                        Akshara Cable Trays manufactures high-load Ladder Trays, Perforated Trays, Enclosed Raceways, IP-rated Junction Boxes, and Structural Supports built to IS, ASTM, and NEMA standards.
                     </p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#products" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition text-center">
-                            Explore Products
+
+                    <div class="animate-in-4 flex flex-wrap gap-4 pt-2">
+                        <a href="#products" class="btn-infra-primary px-7 py-3.5 rounded font-semibold text-sm uppercase tracking-wider inline-flex items-center gap-2.5">
+                            <span>Explore Product Systems</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
-                        <a href="#contact" class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition text-center">
-                            Get in Touch
+                        <a href="#contact" class="btn-infra-outline px-7 py-3.5 rounded font-semibold text-sm uppercase tracking-wider inline-flex items-center gap-2.5">
+                            <i class="fa-solid fa-file-lines text-[#E05A1E]"></i>
+                            <span>Submit BOQ / RFQ</span>
                         </a>
                     </div>
-                </div>
-                <div class="bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg shadow-2xl h-96 flex items-center justify-center">
-                    <div class="text-white text-center p-8">
-                        <div class="text-6xl mb-4">📦</div>
-                        <p class="text-2xl font-bold">Professional Cable Management</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Features Section -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Why Choose Us</h2>
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-lg shadow-md hover:shadow-lg transition">
-                    <div class="text-4xl mb-4">✓</div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-3">High Quality</h3>
-                    <p class="text-gray-700">Premium materials and rigorous quality standards ensure durability and performance.</p>
-                </div>
-                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-lg shadow-md hover:shadow-lg transition">
-                    <div class="text-4xl mb-4">⚙️</div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Expert Design</h3>
-                    <p class="text-gray-700">Our experienced team designs solutions tailored to your specific requirements.</p>
-                </div>
-                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-lg shadow-md hover:shadow-lg transition">
-                    <div class="text-4xl mb-4">🚀</div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Fast Support</h3>
-                    <p class="text-gray-700">Quick installation, maintenance, and 24/7 customer support for all your needs.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section id="products" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Our Products</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
-                <!-- Product 1: Ladder Trays -->
-                <a href="ladder-tray.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition hover:scale-105">
-                    <div class="h-40 flex items-center justify-center bg-gray-200">
-                        <img src="images/ladder 1.jpg" alt="Ladder Tray" class="h-full object-cover w-full">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Ladder Cable Trays</h3>
-                        <p class="text-gray-700 text-sm mb-4">Heavy-duty ladder design with maximum load capacity.</p>
-                        <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-800">
-                            View Details →
+                    <!-- Hard Engineering Metrics -->
+                    <div class="animate-in-4 grid grid-cols-3 gap-6 pt-8 border-t border-white/10">
+                        <div>
+                            <div class="font-display text-2xl sm:text-3xl font-bold text-white">500+</div>
+                            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-slate-400 mt-1">Projects Supplied</div>
                         </div>
-                    </div>
-                </a>
-
-                <!-- Product 2: Perforated Trays -->
-                <a href="perforated-tray.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition hover:scale-105">
-                    <div class="h-40 flex items-center justify-center bg-gray-200">
-                        <img src="images/perforated.jpg" alt="Perforated Tray" class="h-full object-cover w-full">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Perforated Trays</h3>
-                        <p class="text-gray-700 text-sm mb-4">Superior ventilation for outdoor applications.</p>
-                        <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-800">
-                            View Details →
+                        <div>
+                            <div class="font-display text-2xl sm:text-3xl font-bold text-[#E05A1E]">15+ Yrs</div>
+                            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-slate-400 mt-1">Plant Experience</div>
                         </div>
-                    </div>
-                </a>
-
-                <!-- Product 3: Raceway -->
-                <a href="raceway.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition hover:scale-105">
-                    <div class="h-40 flex items-center justify-center bg-gray-200">
-                        <img src="images/raceway.jpg" alt="Cable Raceway" class="h-full object-cover w-full">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cable Raceways</h3>
-                        <p class="text-gray-700 text-sm mb-4">Enclosed systems for professional cable management.</p>
-                        <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-800">
-                            View Details →
+                        <div>
+                            <div class="font-display text-2xl sm:text-3xl font-bold text-white">500 kg/m</div>
+                            <div class="font-mono-tech text-[11px] uppercase tracking-wider text-slate-400 mt-1">Max Load Rating</div>
                         </div>
-                    </div>
-                </a>
-
-                <!-- Product 4: Junction Boxes -->
-                <a href="junction-box.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition hover:scale-105">
-                    <div class="h-40 flex items-center justify-center bg-gray-200">
-                        <img src="images/junction-box2.jpg" alt="Junction Boxes" class="h-full object-cover w-full">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Junction Boxes</h3>
-                        <p class="text-gray-700 text-sm mb-4">Secure cable connections and transitions.</p>
-                        <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-800">
-                            View Details →
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Product 5: Supports -->
-                <a href="supports.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition hover:scale-105">
-                    <div class="h-40 flex items-center justify-center bg-gray-200">
-                        <img src="images/supports1.jpg" alt="Supports & Brackets" class="h-full object-cover w-full">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">Supports & Brackets</h3>
-                        <p class="text-gray-700 text-sm mb-4">Heavy-duty mounting and support systems.</p>
-                        <div class="flex items-center text-blue-600 font-semibold text-sm hover:text-blue-800">
-                            View Details →
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="bg-gradient-to-br from-blue-100 to-indigo-100 rounded-lg h-96 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <div class="text-6xl mb-4">🏢</div>
-                        <p class="text-2xl font-bold text-gray-800">About Akshara Cable Trays</p>
                     </div>
                 </div>
-                <div class="space-y-6">
-                    <h2 class="text-4xl font-bold text-gray-900">About Akshara Cable Trays</h2>
-                    <p class="text-gray-700 text-lg">
-                        Akshara Cable Trays is a leading manufacturer of premium cable management solutions with years of industry expertise. We specialize in providing innovative, reliable, and cost-effective cable tray systems for industries ranging from power generation to telecommunications.
-                    </p>
-                    <p class="text-gray-700 text-lg">
-                        Our commitment to quality, innovation, and customer satisfaction has made us a trusted partner for businesses across the globe. We combine advanced manufacturing techniques with rigorous quality control to ensure every product meets the highest standards.
-                    </p>
-                    <div class="grid grid-cols-3 gap-6 pt-6">
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-blue-600">500+</div>
-                            <p class="text-gray-600">Projects Completed</p>
+
+                <!-- Right: Industrial Video Viewport -->
+                <div class="lg:col-span-6 animate-in-3">
+                    <div class="bg-[#18202C] p-2.5 rounded border border-white/15 shadow-2xl">
+                        <div class="relative aspect-video bg-black overflow-hidden rounded-sm">
+                            <video autoplay muted loop playsinline poster="images/ladder 1.jpg" class="w-full h-full object-cover">
+                                <source src="videos/intro.mp4" type="video/mp4">
+                            </video>
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0F141C]/80 via-transparent to-transparent pointer-events-none"></div>
+                            <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-xs font-mono-tech">
+                                <span class="text-white bg-black/65 px-2.5 py-1 rounded border border-white/15">
+                                    <i class="fa-solid fa-video text-[#E05A1E] mr-1.5"></i>SYSTEM OVERVIEW
+                                </span>
+                                <span class="text-slate-300 bg-black/65 px-2.5 py-1 rounded border border-white/15">
+                                    HYDERABAD PLANT
+                                </span>
+                            </div>
                         </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-blue-600">15+</div>
-                            <p class="text-gray-600">Years Experience</p>
-                        </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-blue-600">100%</div>
-                            <p class="text-gray-600">Customer Satisfied</p>
+                        <div class="grid grid-cols-3 gap-2 pt-2.5 text-center font-mono-tech text-[11px] text-slate-300">
+                            <div class="bg-[#0F141C] py-2 rounded-sm border border-white/10">HDGI 65–100 &mu;m</div>
+                            <div class="bg-[#0F141C] py-2 rounded-sm border border-white/10">SS 304 / 316L</div>
+                            <div class="bg-[#0F141C] py-2 rounded-sm border border-white/10">CUSTOM FABRICATION</div>
                         </div>
                     </div>
                 </div>
@@ -212,85 +170,516 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Get In Touch</h2>
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="text-4xl mb-4">📍</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Location</h3>
-                    <p class="text-gray-700">Plot No: 382,382, S.V.C.I.A, SVGIE, Hyderabad, Medchal‑500055</p>
-                </div>
-                <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="text-4xl mb-4">📞</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Phone</h3>
-                    <p class="text-gray-700"><a href="tel:+919133883496" class="hover:text-blue-600">+91 9133883496</a><br><a href="tel:+919392408589" class="hover:text-blue-600">+91 9392408589</a></p>
-                </div>
-                <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="text-4xl mb-4">✉️</div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-2">Email</h3>
-                    <p class="text-gray-700"><a href="mailto:aksharacabletrays@gmail.com" class="hover:text-blue-600">aksharacabletrays@gmail.com</a><br><a href="mailto:sahithakshara@gmail.com" class="hover:text-blue-600">sahithakshara@gmail.com</a></p>
-                </div>
-            </div>
-
-            <!-- Contact Form -->
-            <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg">
-                <h3 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
-                <form id="contact-form" class="space-y-4">
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <input type="text" placeholder="Your Name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
-                        <input type="email" placeholder="Your Email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
-                    </div>
-                    <input type="text" placeholder="Subject" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600">
-                    <textarea placeholder="Your Message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600"></textarea>
-                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
-                        Send Message
-                    </button>
-                </form>
-            </div>
+    <!-- ==================== SECTORS MARQUEE ==================== -->
+    <div class="bg-[#18202C] border-b border-white/10 py-3.5 overflow-hidden marquee-wrapper">
+        <div class="marquee-track items-center gap-12 text-xs font-mono-tech uppercase tracking-[0.2em] text-slate-300">
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Power Generation &amp; Substations</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Hyperscale Data Centers</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Metro Rail &amp; Tunnels</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Oil, Gas &amp; Refineries</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Pharmaceuticals &amp; Cleanrooms</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Solar &amp; Utility Grids</span>
+            <!-- Loop duplicate -->
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Power Generation &amp; Substations</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Hyperscale Data Centers</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Metro Rail &amp; Tunnels</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Oil, Gas &amp; Refineries</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Pharmaceuticals &amp; Cleanrooms</span>
+            <span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#E05A1E]"></span>Solar &amp; Utility Grids</span>
         </div>
-    </section>
+    </div>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
+    <!-- ==================== 01 // PRODUCT SYSTEMS ==================== -->
+    <section id="products" class="py-24 blueprint-light">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-3 gap-8 mb-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal-card">
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Akshara Cable Trays</h3>
-                    <p class="text-gray-400">Premium cable management solutions for industries worldwide.</p>
+                    <span class="font-mono-tech text-xs uppercase tracking-[0.22em] text-[#E05A1E] font-semibold block mb-2">
+                        01 // Product Systems
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#0F141C]">
+                        Cable Management Portfolio
+                    </h2>
                 </div>
+                <p class="text-slate-600 max-w-md text-sm sm:text-base">
+                    Every system is precision-formed, load-tested, and available in custom widths, side-rail heights, and corrosion-resistant finishes.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-6 gap-6">
+
+                <!-- 1. Ladder Cable Trays -->
+                <a href="ladder-tray.html" class="infra-product-card reveal-card md:col-span-3 rounded overflow-hidden group block">
+                    <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                        <video autoplay muted loop playsinline poster="images/ladder 1.jpg" class="media-zoom w-full h-full object-cover">
+                            <source src="videos/ladder.mp4" type="video/mp4">
+                        </video>
+                        <span class="absolute top-3 left-3 font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-[#0F141C]/90 text-white rounded-sm">
+                            SYS-01 &bull; Heavy Duty
+                        </span>
+                    </div>
+                    <div class="p-6 sm:p-7">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-display text-2xl font-bold text-[#0F141C] group-hover:text-[#0F3D6E] transition-colors">
+                                Ladder Cable Trays
+                            </h3>
+                            <span class="card-arrow text-slate-400">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            High-strength C-channel side rails with welded rungs for maximum load capacity, free-air cable cooling, and long-span power distribution.
+                        </p>
+                        <div class="grid grid-cols-2 gap-2 pt-4 border-t border-slate-200 font-mono-tech text-xs text-slate-700">
+                            <div><span class="text-slate-400 block text-[10px]">WIDTH</span>300 – 1000 mm</div>
+                            <div><span class="text-slate-400 block text-[10px]">MAX LOAD</span>Up to 500 kg/m</div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 2. Perforated Cable Trays -->
+                <a href="perforated-tray.html" class="infra-product-card reveal-card md:col-span-3 rounded overflow-hidden group block">
+                    <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                        <video autoplay muted loop playsinline poster="images/perforated.jpg" class="media-zoom w-full h-full object-cover">
+                            <source src="videos/proforate_cable_tray.mp4" type="video/mp4">
+                        </video>
+                        <span class="absolute top-3 left-3 font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-[#0F141C]/90 text-white rounded-sm">
+                            SYS-02 &bull; Ventilated
+                        </span>
+                    </div>
+                    <div class="p-6 sm:p-7">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-display text-2xl font-bold text-[#0F141C] group-hover:text-[#0F3D6E] transition-colors">
+                                Perforated Cable Trays
+                            </h3>
+                            <span class="card-arrow text-slate-400">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            CNC-slotted base with rolled return flanges for continuous cable support, heat dissipation, and water drainage in outdoor and plant runs.
+                        </p>
+                        <div class="grid grid-cols-2 gap-2 pt-4 border-t border-slate-200 font-mono-tech text-xs text-slate-700">
+                            <div><span class="text-slate-400 block text-[10px]">WIDTH</span>50 – 900 mm</div>
+                            <div><span class="text-slate-400 block text-[10px]">MAX LOAD</span>Up to 300 kg/m</div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 3. Cable Raceways -->
+                <a href="raceway.html" class="infra-product-card reveal-card md:col-span-2 rounded overflow-hidden group block">
+                    <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                        <video autoplay muted loop playsinline poster="images/raceway.jpg" class="media-zoom w-full h-full object-cover">
+                            <source src="videos/cable_raceway.mp4" type="video/mp4">
+                        </video>
+                        <span class="absolute top-3 left-3 font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-[#0F141C]/90 text-white rounded-sm">
+                            SYS-03 &bull; Enclosed
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-display text-xl font-bold text-[#0F141C] group-hover:text-[#0F3D6E] transition-colors">
+                                Cable Raceways
+                            </h3>
+                            <span class="card-arrow text-slate-400"><i class="fa-solid fa-arrow-right text-sm"></i></span>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Enclosed trunking with removable covers and optional EMI divider partitions for data centers and commercial interiors.
+                        </p>
+                        <div class="pt-3 border-t border-slate-200 font-mono-tech text-xs text-slate-700">
+                            40–200 mm Width &bull; 1.0–1.6 mm Wall
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 4. Junction Boxes -->
+                <a href="junction-box.html" class="infra-product-card reveal-card md:col-span-2 rounded overflow-hidden group block">
+                    <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                        <video autoplay muted loop playsinline poster="images/junction-box2.jpg" class="media-zoom w-full h-full object-cover">
+                            <source src="videos/junction_box.mp4" type="video/mp4">
+                        </video>
+                        <span class="absolute top-3 left-3 font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-[#0F141C]/90 text-white rounded-sm">
+                            SYS-04 &bull; IP54 / IP65
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-display text-xl font-bold text-[#0F141C] group-hover:text-[#0F3D6E] transition-colors">
+                                Junction Boxes
+                            </h3>
+                            <span class="card-arrow text-slate-400"><i class="fa-solid fa-arrow-right text-sm"></i></span>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Gasket-sealed enclosures with multi-gland knockouts for protected cable splicing, branching, and termination.
+                        </p>
+                        <div class="pt-3 border-t border-slate-200 font-mono-tech text-xs text-slate-700">
+                            IP54 / IP65 &bull; -40°C to +85°C
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 5. Supports & Brackets (Uses 8-sec clip of intro.mp4) -->
+                <a href="supports.html" class="infra-product-card reveal-card md:col-span-2 rounded overflow-hidden group block">
+                    <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                        <video autoplay muted playsinline poster="images/supports1.jpg" class="media-zoom w-full h-full object-cover">
+                            <source src="videos/intro.mp4#t=0,8" type="video/mp4">
+                        </video>
+                        <span class="absolute top-3 left-3 font-mono-tech text-[11px] uppercase tracking-wider px-2.5 py-1 bg-[#0F141C]/90 text-white rounded-sm">
+                            SYS-05 &bull; Structural
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-display text-xl font-bold text-[#0F141C] group-hover:text-[#0F3D6E] transition-colors">
+                                Supports &amp; Brackets
+                            </h3>
+                            <span class="card-arrow text-slate-400"><i class="fa-solid fa-arrow-right text-sm"></i></span>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Slotted C-channels, wall cantilevers, and trapeze hangers rated up to 1500 kg per support point.
+                        </p>
+                        <div class="pt-3 border-t border-slate-200 font-mono-tech text-xs text-slate-700">
+                            500–1500 kg Rating &bull; ASTM A123
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 02 // SURFACE METALLURGY & FINISHES ==================== -->
+    <section id="finishes" class="py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-10 reveal-card">
+                <span class="font-mono-tech text-xs uppercase tracking-[0.22em] text-[#E05A1E] font-semibold block mb-2">
+                    02 // Surface Metallurgy
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#0F141C] mb-3">
+                    Coating Grades for Every Environment
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Select a material finish to inspect standard compliance, coating thickness, and recommended industrial deployment.
+                </p>
+            </div>
+
+            <!-- Pure-CSS Radio Tabs -->
+            <div>
+                <input type="radio" name="finish-tab" id="tab-hdgi" class="finish-radio" checked>
+                <input type="radio" name="finish-tab" id="tab-pregalv" class="finish-radio">
+                <input type="radio" name="finish-tab" id="tab-powder" class="finish-radio">
+                <input type="radio" name="finish-tab" id="tab-ss" class="finish-radio">
+
+                <div class="finish-labels grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+                    <label for="tab-hdgi" class="finish-tab-label rounded px-4 py-3 text-center font-semibold text-xs sm:text-sm">
+                        Hot-Dip Galvanized (HDGI)
+                    </label>
+                    <label for="tab-pregalv" class="finish-tab-label rounded px-4 py-3 text-center font-semibold text-xs sm:text-sm">
+                        Pre-Galvanized (GI)
+                    </label>
+                    <label for="tab-powder" class="finish-tab-label rounded px-4 py-3 text-center font-semibold text-xs sm:text-sm">
+                        Powder Coated (RAL)
+                    </label>
+                    <label for="tab-ss" class="finish-tab-label rounded px-4 py-3 text-center font-semibold text-xs sm:text-sm">
+                        Stainless Steel (SS 304/316)
+                    </label>
+                </div>
+
+                <div class="finish-panels bg-[#F8FAFC] border border-slate-200 rounded p-6 sm:p-10">
+                    <!-- HDGI -->
+                    <div id="panel-hdgi" class="finish-panel md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-7 space-y-4">
+                            <span class="font-mono-tech text-xs uppercase tracking-widest text-[#0F3D6E] font-semibold">IS 2629 / ASTM A123</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0F141C]">Hot-Dip Galvanized Steel</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                                Full molten-zinc immersion after fabrication seals every weld, edge, and perforation with a metallurgical zinc-iron alloy barrier for maximum outdoor longevity.
+                            </p>
+                            <div class="grid grid-cols-3 gap-3 pt-2 text-xs font-mono-tech">
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">COATING</span>
+                                    <strong class="text-[#0F141C]">65 – 100 &mu;m</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">ENVIRONMENT</span>
+                                    <strong class="text-[#0F141C]">Outdoor / Coastal</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">SERVICE LIFE</span>
+                                    <strong class="text-[#0F141C]">25+ Years</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-5">
+                            <img src="images/faq 6 hdgi 1.webp" alt="Hot-Dip Galvanized Finish" class="w-full h-56 object-cover rounded border border-slate-200">
+                        </div>
+                    </div>
+
+                    <!-- Pre-Galvanized -->
+                    <div id="panel-pregalv" class="finish-panel md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-7 space-y-4">
+                            <span class="font-mono-tech text-xs uppercase tracking-widest text-[#0F3D6E] font-semibold">IS 277 / ASTM A653</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0F141C]">Pre-Galvanized Steel (GI)</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                                Smooth, uniform mill-galvanized zinc finish engineered for indoor commercial buildings, IT parks, warehouses, and dry industrial bays.
+                            </p>
+                            <div class="grid grid-cols-3 gap-3 pt-2 text-xs font-mono-tech">
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">COATING</span>
+                                    <strong class="text-[#0F141C]">120 – 275 GSM</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">ENVIRONMENT</span>
+                                    <strong class="text-[#0F141C]">Indoor Dry</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">TURNAROUND</span>
+                                    <strong class="text-[#0F141C]">Rapid Dispatch</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-5">
+                            <img src="images/perforated-2.jpg" alt="Pre-Galvanized Finish" class="w-full h-56 object-cover rounded border border-slate-200">
+                        </div>
+                    </div>
+
+                    <!-- Powder Coated -->
+                    <div id="panel-powder" class="finish-panel md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-7 space-y-4">
+                            <span class="font-mono-tech text-xs uppercase tracking-widest text-[#0F3D6E] font-semibold">Epoxy / Polyester RAL</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0F141C]">Electrostatic Powder Coated</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                                Oven-cured polymer coating in custom RAL shades for color-coded server rooms, exposed architectural ceilings, and chemical-resistant zones.
+                            </p>
+                            <div class="grid grid-cols-3 gap-3 pt-2 text-xs font-mono-tech">
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">FILM</span>
+                                    <strong class="text-[#0F141C]">60 – 80 &mu;m</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">COLORS</span>
+                                    <strong class="text-[#0F141C]">Custom RAL</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">ENVIRONMENT</span>
+                                    <strong class="text-[#0F141C]">Data Centers</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-5">
+                            <img src="images/raceway.jpg" alt="Powder Coated Finish" class="w-full h-56 object-cover rounded border border-slate-200">
+                        </div>
+                    </div>
+
+                    <!-- Stainless Steel -->
+                    <div id="panel-ss" class="finish-panel md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-7 space-y-4">
+                            <span class="font-mono-tech text-xs uppercase tracking-widest text-[#0F3D6E] font-semibold">AISI 304 / 316L</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0F141C]">Stainless Steel (SS 304 / 316L)</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                                Superior resistance to acids, alkalis, and marine salt spray—purpose-built for pharmaceutical cleanrooms, food processing, and offshore rigs.
+                            </p>
+                            <div class="grid grid-cols-3 gap-3 pt-2 text-xs font-mono-tech">
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">GRADE</span>
+                                    <strong class="text-[#0F141C]">304 / 316L</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">HYGIENE</span>
+                                    <strong class="text-[#0F141C]">Cleanroom Grade</strong>
+                                </div>
+                                <div class="bg-white p-3 rounded border border-slate-200">
+                                    <span class="text-slate-400 block text-[10px]">ENVIRONMENT</span>
+                                    <strong class="text-[#0F141C]">Pharma / Marine</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:col-span-5">
+                            <img src="images/ladder 2 .jpg" alt="Stainless Steel Finish" class="w-full h-56 object-cover rounded border border-slate-200">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 03 // MANUFACTURING & QUALITY ==================== -->
+    <section id="manufacturing" class="py-24 bg-[#0F141C] blueprint-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 reveal-card">
+                    <div class="bg-[#18202C] p-2 rounded border border-white/15 shadow-2xl">
+                        <div class="relative aspect-video bg-black overflow-hidden rounded-sm">
+                            <video autoplay muted loop playsinline poster="images/IMG-20250102-WA0026.jpg" class="w-full h-full object-cover">
+                                <source src="videos/gemini_generated_video_d7c1cef0.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6 reveal-card">
+                    <span class="font-mono-tech text-xs uppercase tracking-[0.22em] text-[#E05A1E] font-semibold block">
+                        03 // Manufacturing &amp; QA
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white leading-tight">
+                        Precision Fabrication from Our Hyderabad Plant.
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        With over 15 years of manufacturing excellence, Akshara Cable Trays combines CNC punching, automated roll-forming, and strict load-deflection &amp; zinc-thickness inspections to deliver zero-defect cable support infrastructure.
+                    </p>
+
+                    <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-[#18202C] border border-white/10 p-4 rounded">
+                            <i class="fa-solid fa-ruler-combined text-[#E05A1E] text-lg mb-2"></i>
+                            <h4 class="font-display font-bold text-white text-sm">Custom Fabrication</h4>
+                            <p class="text-slate-400 text-xs mt-1">Bends, tees, crosses &amp; reducers built to site BOQ.</p>
+                        </div>
+                        <div class="bg-[#18202C] border border-white/10 p-4 rounded">
+                            <i class="fa-solid fa-vial-circle-check text-[#E05A1E] text-lg mb-2"></i>
+                            <h4 class="font-display font-bold text-white text-sm">QA Inspected</h4>
+                            <p class="text-slate-400 text-xs mt-1">Micron-level zinc &amp; structural load verification.</p>
+                        </div>
+                        <div class="bg-[#18202C] border border-white/10 p-4 rounded">
+                            <i class="fa-solid fa-truck-fast text-[#E05A1E] text-lg mb-2"></i>
+                            <h4 class="font-display font-bold text-white text-sm">Pan-India Dispatch</h4>
+                            <p class="text-slate-400 text-xs mt-1">Reliable logistics for EPC &amp; industrial schedules.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 04 // B2B RFQ & CONTACT ==================== -->
+    <section id="contact" class="py-24 bg-[#F3F5F8]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <!-- Left: Engineering Desk Info -->
+                <div class="lg:col-span-5 space-y-6 reveal-card">
+                    <div>
+                        <span class="font-mono-tech text-xs uppercase tracking-[0.22em] text-[#E05A1E] font-semibold block mb-2">
+                            04 // Request For Quotation
+                        </span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#0F141C] mb-3">
+                            Direct Engineering Desk
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base">
+                            Send your tray widths, thicknesses, finish grades, and quantities for a factory-direct quotation.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white border border-slate-200 rounded p-5 flex items-start gap-4">
+                            <i class="fa-solid fa-location-dot text-[#E05A1E] text-lg mt-1"></i>
+                            <div>
+                                <h4 class="font-display font-bold text-[#0F141C] text-sm">Manufacturing Plant</h4>
+                                <p class="text-slate-600 text-sm mt-0.5">Plot No: 382,382, S.V.C.I.A, SVGIE, Hyderabad, Medchal‑500055</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-slate-200 rounded p-5 flex items-start gap-4">
+                            <i class="fa-solid fa-phone text-[#0F3D6E] text-lg mt-1"></i>
+                            <div>
+                                <h4 class="font-display font-bold text-[#0F141C] text-sm">Sales &amp; Technical Desk</h4>
+                                <p class="font-mono-tech text-sm text-slate-700 mt-0.5">
+                                    <a href="tel:+919133883496" class="hover:text-[#E05A1E] transition block">+91 9133883496</a>
+                                    <a href="tel:+919392408589" class="hover:text-[#E05A1E] transition block">+91 9392408589</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-slate-200 rounded p-5 flex items-start gap-4">
+                            <i class="fa-solid fa-envelope text-[#0F3D6E] text-lg mt-1"></i>
+                            <div>
+                                <h4 class="font-display font-bold text-[#0F141C] text-sm">Email</h4>
+                                <p class="text-sm text-slate-700 mt-0.5">
+                                    <a href="mailto:aksharacabletrays@gmail.com" class="hover:text-[#E05A1E] transition block">aksharacabletrays@gmail.com</a>
+                                    <a href="mailto:sahithakshara@gmail.com" class="hover:text-[#E05A1E] transition block">sahithakshara@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Structured RFQ Form -->
+                <div class="lg:col-span-7 reveal-card">
+                    <div class="bg-white border border-slate-200 rounded p-8 sm:p-10 shadow-sm">
+                        <h3 class="font-display text-2xl font-bold text-[#0F141C] mb-6">Submit Project Inquiry</h3>
+                        <form action="mailto:aksharacabletrays@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block font-mono-tech text-[11px] uppercase tracking-wider text-slate-500 mb-1.5">Full Name *</label>
+                                    <input type="text" name="Name" placeholder="Your Name / Company" required class="input-infra w-full px-4 py-3 rounded text-sm">
+                                </div>
+                                <div>
+                                    <label class="block font-mono-tech text-[11px] uppercase tracking-wider text-slate-500 mb-1.5">Email Address *</label>
+                                    <input type="email" name="Email" placeholder="you@company.com" required class="input-infra w-full px-4 py-3 rounded text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block font-mono-tech text-[11px] uppercase tracking-wider text-slate-500 mb-1.5">Product / Subject *</label>
+                                <input type="text" name="Subject" placeholder="e.g., 300mm HDGI Ladder Tray BOQ" required class="input-infra w-full px-4 py-3 rounded text-sm">
+                            </div>
+                            <div>
+                                <label class="block font-mono-tech text-[11px] uppercase tracking-wider text-slate-500 mb-1.5">Specifications &amp; Quantities *</label>
+                                <textarea name="Message" placeholder="Specify widths, heights, thicknesses, finish (HDGI/GI/SS), and required meters..." rows="5" required class="input-infra w-full px-4 py-3 rounded text-sm"></textarea>
+                            </div>
+                            <button type="submit" class="btn-infra-primary w-full py-3.5 rounded font-semibold text-sm uppercase tracking-wider cursor-pointer">
+                                <i class="fa-solid fa-paper-plane mr-2"></i>Send RFQ Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-[#0F141C] text-white border-t border-white/10 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 mb-10">
+                <div class="md:col-span-2 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded bg-[#E05A1E] flex items-center justify-center font-display font-bold text-white">A</div>
+                        <span class="font-display font-bold text-lg text-white">Akshara Cable Trays</span>
+                    </div>
+                    <p class="text-slate-400 text-sm max-w-md leading-relaxed">
+                        Precision-manufactured cable management infrastructure for power, industrial, data center, and commercial projects.
+                    </p>
+                </div>
+
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
-                        <li><a href="#products" class="hover:text-white transition">Products</a></li>
-                        <li><a href="#about" class="hover:text-white transition">About</a></li>
-                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    <h4 class="font-mono-tech text-xs uppercase tracking-widest text-slate-400 mb-4">Product Systems</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><a href="ladder-tray.html" class="hover:text-[#E05A1E] transition">Ladder Cable Trays</a></li>
+                        <li><a href="perforated-tray.html" class="hover:text-[#E05A1E] transition">Perforated Trays</a></li>
+                        <li><a href="raceway.html" class="hover:text-[#E05A1E] transition">Cable Raceways</a></li>
+                        <li><a href="junction-box.html" class="hover:text-[#E05A1E] transition">Junction Boxes</a></li>
+                        <li><a href="supports.html" class="hover:text-[#E05A1E] transition">Supports &amp; Brackets</a></li>
                     </ul>
                 </div>
+
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Connect With Us</h3>
-                    <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">LinkedIn</a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">Twitter</a>
-                    </div>
-                    <p class="text-gray-400 mt-4">Phone: +91 9133883496 / +91 9392408589</p>
-                    <p class="text-gray-400">Email: <a href="mailto:aksharacabletrays@gmail.com" class="hover:text-white">aksharacabletrays@gmail.com</a></p>
+                    <h4 class="font-mono-tech text-xs uppercase tracking-widest text-slate-400 mb-4">Direct Contact</h4>
+                    <p class="text-slate-300 text-sm font-mono-tech mb-2">+91 9133883496<br>+91 9392408589</p>
+                    <p class="text-slate-400 text-sm">
+                        <a href="mailto:aksharacabletrays@gmail.com" class="hover:text-[#E05A1E] transition">aksharacabletrays@gmail.com</a>
+                    </p>
                 </div>
             </div>
-            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+
+            <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
                 <p>&copy; 2026 Akshara Cable Trays. All rights reserved.</p>
+                <p class="font-mono-tech">www.aksharacabletrays.in</p>
             </div>
         </div>
     </footer>
 
-    <!-- WhatsApp floating button -->
-    <a href="https://wa.me/919133883496?text=Hi" target="_blank" class="fixed bottom-4 right-4 bg-green-500 hover:bg-green-600 p-3 rounded-full shadow-lg z-50" aria-label="Chat on WhatsApp">
-        <img src="images/whatsapp.png" alt="WhatsApp" class="w-6 h-6">
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919133883496?text=Hi" target="_blank"
+       class="whatsapp-pulse fixed bottom-5 right-5 bg-green-500 hover:bg-green-400 p-3.5 rounded-full shadow-2xl z-50 transition-transform hover:scale-110"
+       aria-label="Chat on WhatsApp">
+        <img src="images/whatsapp.png" alt="WhatsApp" class="w-7 h-7">
     </a>
 
-    <script src="script.js"></script>
 </body>
 </html>

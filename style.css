@@ -1,128 +1,164 @@
-/* Custom Styles for Akshara Cable Trays */
+/* ==========================================================================
+   Akshara Cable Trays — Precision Industrial Infrastructure Design System
+   Pure HTML + CSS Transitions, Architectural Grid & Tactile Micro-interactions
+   ========================================================================== */
 
-* {
-    margin: 0;
-    padding: 0;
+:root {
+    --infra-graphite: #0F141C;
+    --infra-steel: #18202C;
+    --infra-slate: #334155;
+    --infra-concrete: #F3F5F8;
+    --infra-white: #FFFFFF;
+    --infra-border: #DCE2EA;
+    --infra-orange: #E05A1E;
+    --infra-orange-hover: #C84B14;
+    --infra-navy: #0F3D6E;
+}
+
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    background-color: var(--infra-concrete);
+    color: var(--infra-graphite);
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-    line-height: 1.6;
-    color: #333;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--infra-concrete);
+    color: var(--infra-graphite);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
 }
 
-/* Navigation Animations */
-nav a {
+h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.025em;
+}
+
+.font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+::selection {
+    background: rgba(224, 90, 30, 0.2);
+    color: #0F141C;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #E2E8F0;
+}
+::-webkit-scrollbar-thumb {
+    background: #0F3D6E;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #E05A1E;
+}
+
+/* ==========================================================================
+   Architectural Top Bar & Navigation
+   ========================================================================== */
+.infra-nav {
+    background: rgba(15, 20, 28, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-link {
     position: relative;
-    transition: all 0.3s ease;
+    transition: color 0.25s ease;
 }
 
-nav a::after {
+.nav-link::after {
     content: '';
     position: absolute;
-    bottom: -5px;
     left: 0;
-    width: 0;
-    height: 2px;
-    background-color: rgba(255, 255, 255, 0.6);
-    transition: width 0.3s ease;
-}
-
-nav a:hover::after {
+    bottom: -6px;
     width: 100%;
+    height: 2px;
+    background: var(--infra-orange);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Section Animations */
-section {
-    position: relative;
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
 }
 
-/* Product Cards Animation */
-.product-card {
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+/* Pure-CSS Mobile Menu Toggle */
+#nav-toggle {
+    display: none;
 }
 
-.product-card:hover {
-    transform: translateY(-10px);
-}
-
-/* Button Animations */
-button, a[class*="bg-blue"] {
-    position: relative;
+.mobile-drawer {
+    max-height: 0;
+    opacity: 0;
     overflow: hidden;
-    transition: all 0.3s ease;
+    transform: translateY(-6px);
+    transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.3s ease,
+                transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-button::before, a[class*="bg-blue"]::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 0;
-    height: 0;
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.3);
-    transform: translate(-50%, -50%);
-    transition: width 0.6s, height 0.6s;
+#nav-toggle:checked ~ .mobile-drawer {
+    max-height: 420px;
+    opacity: 1;
+    transform: translateY(0);
 }
 
-button:active::before, a[class*="bg-blue"]:active::before {
-    width: 300px;
-    height: 300px;
+.hamburger-line {
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+    transform-origin: center;
 }
 
-/* Hero Section */
-.hero-gradient {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+#nav-toggle:checked ~ .nav-bar-inner .hamburger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+#nav-toggle:checked ~ .nav-bar-inner .hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+#nav-toggle:checked ~ .nav-bar-inner .hamburger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Feature Cards */
-.feature-card {
-    background: white;
-    border-left: 4px solid #2563eb;
-    transition: all 0.3s ease;
+/* ==========================================================================
+   Blueprint & Drafting Grid Surfaces
+   ========================================================================== */
+.blueprint-dark {
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
 }
 
-.feature-card:hover {
-    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.1);
-    transform: translateX(5px);
+.blueprint-light {
+    background-image:
+        linear-gradient(to right, rgba(15, 61, 110, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 61, 110, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
 }
 
-/* Form Styling */
-input, textarea {
-    transition: all 0.3s ease;
-}
-
-input:focus, textarea:focus {
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
-    transform: translateY(-2px);
-}
-
-/* Responsive Typography */
-@media (max-width: 768px) {
-    h1 {
-        font-size: 2.5rem !important;
-    }
-
-    h2 {
-        font-size: 2rem !important;
-    }
-
-    .grid {
-        grid-template-columns: 1fr !important;
-    }
-}
-
-/* Loading Animation */
-@keyframes fadeInUp {
+/* ==========================================================================
+   Kinetic Entrances & Scroll-Driven Reveals
+   ========================================================================== */
+@keyframes slideUpClean {
     from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translateY(22px);
     }
     to {
         opacity: 1;
@@ -130,45 +166,231 @@ input:focus, textarea:focus {
     }
 }
 
-section {
-    animation: fadeInUp 0.8s ease-out;
+@keyframes marqueeScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
 }
 
-/* Smooth Transitions */
-* {
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+@keyframes pulseRing {
+    0% { transform: scale(0.95); opacity: 0.75; }
+    75% { transform: scale(1.45); opacity: 0; }
+    100% { transform: scale(1.45); opacity: 0; }
 }
 
-/* Scrollbar Styling */
-::-webkit-scrollbar {
-    width: 10px;
-}
+.animate-in-1 { animation: slideUpClean 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both; }
+.animate-in-2 { animation: slideUpClean 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both; }
+.animate-in-3 { animation: slideUpClean 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both; }
+.animate-in-4 { animation: slideUpClean 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both; }
 
-::-webkit-scrollbar-track {
-    background: #f1f1f1;
-}
+@supports (animation-timeline: view()) {
+    @keyframes scrollReveal {
+        from {
+            opacity: 0;
+            transform: translateY(28px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 
-::-webkit-scrollbar-thumb {
-    background: #2563eb;
-    border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: #1d4ed8;
-}
-
-/* Accessibility */
-@media (prefers-reduced-motion: reduce) {
-    * {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+    .reveal-card {
+        animation: scrollReveal linear both;
+        animation-timeline: view();
+        animation-range: entry 4% cover 24%;
     }
 }
 
-/* Print Styles */
-@media print {
-    nav, button, .contact-form {
-        display: none;
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marqueeScroll 36s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+/* ==========================================================================
+   Industrial Buttons & Tactile Transitions
+   ========================================================================== */
+.btn-infra-primary {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--infra-orange);
+    color: #FFFFFF;
+    transition: background-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.btn-infra-primary::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.26), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-infra-primary:hover {
+    background-color: var(--infra-orange-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -8px rgba(224, 90, 30, 0.5);
+}
+
+.btn-infra-primary:hover::after {
+    left: 140%;
+}
+
+.btn-infra-outline {
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.04);
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-infra-outline:hover {
+    border-color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   Solid Engineering Product Cards
+   ========================================================================== */
+.infra-product-card {
+    position: relative;
+    background: var(--infra-white);
+    border: 1px solid var(--infra-border);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.3s ease;
+}
+
+.infra-product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--infra-orange);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: 20;
+}
+
+.infra-product-card:hover {
+    transform: translateY(-6px);
+    border-color: #94A3B8;
+    box-shadow: 0 22px 44px -16px rgba(15, 20, 28, 0.14);
+}
+
+.infra-product-card:hover::before {
+    transform: scaleX(1);
+}
+
+.infra-product-card .media-zoom {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.infra-product-card:hover .media-zoom {
+    transform: scale(1.06);
+}
+
+.infra-product-card .card-arrow {
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+}
+
+.infra-product-card:hover .card-arrow {
+    transform: translateX(5px);
+    color: var(--infra-orange);
+}
+
+/* ==========================================================================
+   Pure-CSS Metallurgy / Finish Tabs
+   ========================================================================== */
+.finish-radio {
+    display: none;
+}
+
+.finish-tab-label {
+    cursor: pointer;
+    border: 1px solid var(--infra-border);
+    background: #FFFFFF;
+    color: #475569;
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.finish-tab-label:hover {
+    border-color: #0F3D6E;
+    color: #0F141C;
+}
+
+.finish-panel {
+    display: none;
+    animation: slideUpClean 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+#tab-hdgi:checked ~ .finish-labels label[for="tab-hdgi"],
+#tab-pregalv:checked ~ .finish-labels label[for="tab-pregalv"],
+#tab-powder:checked ~ .finish-labels label[for="tab-powder"],
+#tab-ss:checked ~ .finish-labels label[for="tab-ss"] {
+    background: #0F141C;
+    border-color: #0F141C;
+    color: #FFFFFF;
+    box-shadow: 0 10px 24px -10px rgba(15, 20, 28, 0.35);
+}
+
+#tab-hdgi:checked ~ .finish-panels #panel-hdgi,
+#tab-pregalv:checked ~ .finish-panels #panel-pregalv,
+#tab-powder:checked ~ .finish-panels #panel-powder,
+#tab-ss:checked ~ .finish-panels #panel-ss {
+    display: grid;
+}
+
+/* ==========================================================================
+   Inputs, Tables & Floating WhatsApp
+   ========================================================================== */
+.input-infra {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    color: #0F141C;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.input-infra:focus {
+    outline: none;
+    background: #FFFFFF;
+    border-color: #0F3D6E;
+    box-shadow: 0 0 0 3px rgba(15, 61, 110, 0.12);
+}
+
+.spec-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.spec-table tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+.whatsapp-pulse::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 9999px;
+    border: 2px solid #22c55e;
+    animation: pulseRing 2.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }

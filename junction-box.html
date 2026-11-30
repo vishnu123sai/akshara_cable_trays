@@ -3,345 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Junction Boxes - Akshara Cable Trays</title>
+    <title>Cable Junction Boxes — Akshara Cable Trays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-white">
-    <!-- Navigation -->
-    <nav class="bg-gradient-to-r from-blue-600 to-blue-800 text-white fixed w-full top-0 z-50 shadow-lg">
+<body class="antialiased">
+    <header class="infra-nav fixed top-0 inset-x-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex items-center space-x-2">
-                    <a href="index.html" class="flex items-center space-x-2 hover:opacity-80 transition">
-                        <div class="text-2xl font-bold">⚡</div>
-                        <span class="text-xl font-bold">Akshara Cable Trays</span>
-                    </a>
+            <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+            <div class="nav-bar-inner flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded bg-[#E05A1E] flex items-center justify-center text-white font-display font-bold text-lg">A</div>
+                    <div>
+                        <span class="font-display font-bold text-lg text-white block leading-none">AKSHARA</span>
+                        <span class="font-mono-tech text-[10px] uppercase tracking-[0.22em] text-slate-400">Cable Trays &amp; Infra</span>
+                    </div>
+                </a>
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="index.html#home" class="nav-link hover:text-white">Home</a>
+                    <a href="index.html#products" class="nav-link active text-white">Product Systems</a>
+                    <a href="index.html#finishes" class="nav-link hover:text-white">Metallurgy</a>
+                    <a href="index.html#manufacturing" class="nav-link hover:text-white">Manufacturing</a>
+                    <a href="index.html#contact" class="nav-link hover:text-white">RFQ &amp; Contact</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="index.html#contact" class="btn-infra-primary text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded">Request BOQ Quote</a>
                 </div>
-                
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html#home" class="hover:text-blue-200 transition">Home</a>
-                    <a href="index.html#products" class="hover:text-blue-200 transition">Products</a>
-                    <a href="index.html#about" class="hover:text-blue-200 transition">About</a>
-                    <a href="index.html#contact" class="hover:text-blue-200 transition">Contact</a>
-                </div>
-
-                <button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1">
-                    <div class="w-6 h-0.5 bg-white"></div>
-                    <div class="w-6 h-0.5 bg-white"></div>
-                    <div class="w-6 h-0.5 bg-white"></div>
-                </button>
+                <label for="nav-toggle" class="md:hidden cursor-pointer p-2 rounded border border-white/15 bg-white/5 flex flex-col justify-center gap-1.5 w-10 h-10 items-center">
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                    <span class="hamburger-line w-5 h-0.5 bg-white block"></span>
+                </label>
             </div>
-
-            <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
-                <a href="index.html#home" class="block hover:text-blue-200 transition py-2">Home</a>
-                <a href="index.html#products" class="block hover:text-blue-200 transition py-2">Products</a>
-                <a href="index.html#about" class="block hover:text-blue-200 transition py-2">About</a>
-                <a href="index.html#contact" class="block hover:text-blue-200 transition py-2">Contact</a>
+            <div class="mobile-drawer md:hidden border-t border-white/10">
+                <div class="py-4 space-y-1 flex flex-col text-sm font-medium">
+                    <a href="index.html#home" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Home</a>
+                    <a href="index.html#products" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">Product Systems</a>
+                    <a href="index.html#contact" class="px-3 py-2.5 rounded text-slate-200 hover:bg-white/5">RFQ &amp; Contact</a>
+                </div>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Breadcrumb -->
-    <div class="bg-gray-100 pt-24 pb-4">
+    <section class="bg-[#0F141C] blueprint-dark text-white pt-28 pb-16 border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center space-x-2 text-gray-600">
-                <a href="index.html" class="text-blue-600 hover:text-blue-800">Home</a>
+            <div class="flex items-center gap-2 text-xs font-mono-tech text-slate-400 mb-8">
+                <a href="index.html" class="hover:text-white transition">Home</a>
                 <span>/</span>
-                <a href="index.html#products" class="text-blue-600 hover:text-blue-800">Products</a>
+                <a href="index.html#products" class="hover:text-white transition">Product Systems</a>
                 <span>/</span>
-                <span class="text-gray-800 font-semibold">Junction Boxes</span>
+                <span class="text-[#E05A1E]">SYS-04 Junction Boxes</span>
             </div>
-        </div>
-    </div>
 
-    <!-- Product Hero Section -->
-    <section class="py-12 bg-gradient-to-br from-orange-50 to-amber-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">Cable Junction Boxes</h1>
-                    <p class="text-xl text-gray-700 mb-6">
-                        Reliable junction and transition boxes for secure cable connections, branching, and direction changes. Available in multiple sizes and materials to meet diverse requirements.
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6 animate-in-1">
+                    <span class="font-mono-tech text-[11px] uppercase tracking-[0.2em] px-3 py-1 rounded bg-white/5 border border-white/15 text-slate-300 inline-block">
+                        SYS-04 &bull; IP54 / IP65 Weatherproof Enclosures
+                    </span>
+                    <h1 class="font-display text-4xl sm:text-5xl font-bold text-white leading-tight">
+                        Cable Junction Boxes
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                        Precision-fabricated junction and transition enclosures for secure cable connections, branching, and direction changes in demanding industrial environments.
                     </p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#specifications" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition text-center">
-                            View Specifications
-                        </a>
-                        <a href="index.html#contact" class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition text-center">
-                            Request Quote
-                        </a>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#specifications" class="btn-infra-primary px-7 py-3.5 rounded font-semibold text-sm uppercase tracking-wider">View Specifications</a>
+                        <a href="index.html#contact" class="btn-infra-outline px-7 py-3.5 rounded font-semibold text-sm uppercase tracking-wider">Request Quote</a>
                     </div>
                 </div>
-                <div class="bg-gradient-to-br from-orange-400 to-amber-600 rounded-lg shadow-2xl h-96 flex items-center justify-center">
-                    <img src="images/junction-box1.jpg" alt="Junction Box" class="w-full h-full object-cover rounded-lg">
+
+                <div class="lg:col-span-6 animate-in-2">
+                    <div class="bg-[#18202C] p-2 rounded border border-white/15 shadow-2xl">
+                        <div class="aspect-video bg-black overflow-hidden rounded-sm">
+                            <video autoplay muted loop playsinline controls poster="images/junction-box1.jpg" class="w-full h-full object-cover">
+                                <source src="videos/junction_box.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Key Features -->
-    <section class="py-16 bg-white">
+    <section class="py-20 bg-[#F3F5F8] blueprint-light">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-gray-900 mb-12">Key Features</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg border-l-4 border-orange-600">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Secure Connections</h3>
-                    <p class="text-gray-700">Sealed compartments for protected cable junctions</p>
+            <h2 class="font-display text-3xl font-bold text-[#0F141C] mb-10">Key Engineering Features</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white border border-slate-200 rounded p-6 space-y-3">
+                    <i class="fa-solid fa-plug-circle-check text-[#E05A1E] text-2xl"></i>
+                    <h3 class="font-display text-lg font-bold text-[#0F141C]">Secure Connections</h3>
+                    <p class="text-slate-600 text-sm">Gasket-sealed compartments protect terminal blocks and cable joints.</p>
                 </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg border-l-4 border-orange-600">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Multiple Entries</h3>
-                    <p class="text-gray-700">Flexible cable entry points and knock-out options</p>
+                <div class="bg-white border border-slate-200 rounded p-6 space-y-3">
+                    <i class="fa-solid fa-diagram-project text-[#0F3D6E] text-2xl"></i>
+                    <h3 class="font-display text-lg font-bold text-[#0F141C]">Multiple Entries</h3>
+                    <p class="text-slate-600 text-sm">Flexible 4 to 12 gland knockouts for multi-directional routing.</p>
                 </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg border-l-4 border-orange-600">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">IP Rating Protection</h3>
-                    <p class="text-gray-700">Weatherproof and dust protection in various ratings</p>
+                <div class="bg-white border border-slate-200 rounded p-6 space-y-3">
+                    <i class="fa-solid fa-cloud-rain text-[#0F3D6E] text-2xl"></i>
+                    <h3 class="font-display text-lg font-bold text-[#0F141C]">IP54 / IP65 Rated</h3>
+                    <p class="text-slate-600 text-sm">Weatherproof and dust-tight protection for indoor and outdoor sites.</p>
                 </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg border-l-4 border-orange-600">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Easy Maintenance</h3>
-                    <p class="text-gray-700">Removable covers for convenient access</p>
+                <div class="bg-white border border-slate-200 rounded p-6 space-y-3">
+                    <i class="fa-solid fa-toolbox text-[#E05A1E] text-2xl"></i>
+                    <h3 class="font-display text-lg font-bold text-[#0F141C]">Easy Maintenance</h3>
+                    <p class="text-slate-600 text-sm">Hinged or screw-locked removable covers for fast inspection.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Specifications Section -->
-    <section id="specifications" class="py-16 bg-gray-50">
+    <section id="specifications" class="py-20 bg-white border-y border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-gray-900 mb-12">Specifications & Dimensions</h2>
-            
-            <div class="grid md:grid-cols-2 gap-12 mb-12">
-                <div class="bg-white p-8 rounded-lg shadow-md">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Standard Sizes</h3>
-                    <table class="w-full">
-                        <thead class="bg-orange-50">
-                            <tr>
-                                <th class="px-4 py-3 text-left font-semibold text-gray-900">Size</th>
-                                <th class="px-4 py-3 text-left font-semibold text-gray-900">Dimensions (L×W×H)</th>
+            <h2 class="font-display text-3xl font-bold text-[#0F141C] mb-10">Specifications &amp; Dimensions</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-[#F8FAFC] border border-slate-200 rounded p-8">
+                    <h3 class="font-display text-xl font-bold text-[#0F141C] mb-6">Standard Sizes</h3>
+                    <table class="w-full spec-table text-sm">
+                        <thead>
+                            <tr class="border-b border-slate-300 text-[#0F3D6E] font-mono-tech text-xs uppercase">
+                                <th class="py-3 text-left">Size</th>
+                                <th class="py-3 text-left">Dimensions (L &times; W &times; H)</th>
                             </tr>
                         </thead>
-                        <tbody class="divide-y divide-gray-200">
-                            <tr>
-                                <td class="px-4 py-3 text-gray-700">Small</td>
-                                <td class="px-4 py-3 text-gray-700">150mm × 100mm × 100mm</td>
-                            </tr>
-                            <tr>
-                                <td class="px-4 py-3 text-gray-700">Medium</td>
-                                <td class="px-4 py-3 text-gray-700">250mm × 200mm × 150mm</td>
-                            </tr>
-                            <tr>
-                                <td class="px-4 py-3 text-gray-700">Large</td>
-                                <td class="px-4 py-3 text-gray-700">400mm × 300mm × 200mm</td>
-                            </tr>
-                            <tr>
-                                <td class="px-4 py-3 text-gray-700">Extra Large</td>
-                                <td class="px-4 py-3 text-gray-700">600mm × 500mm × 250mm</td>
-                            </tr>
-                            <tr>
-                                <td class="px-4 py-3 text-gray-700">Custom</td>
-                                <td class="px-4 py-3 text-gray-700">As per requirement</td>
-                            </tr>
+                        <tbody class="divide-y divide-slate-200 text-slate-700">
+                            <tr><td class="py-3.5">Small</td><td class="py-3.5 font-mono-tech">150mm &times; 100mm &times; 100mm</td></tr>
+                            <tr><td class="py-3.5">Medium</td><td class="py-3.5 font-mono-tech">250mm &times; 200mm &times; 150mm</td></tr>
+                            <tr><td class="py-3.5">Large</td><td class="py-3.5 font-mono-tech">400mm &times; 300mm &times; 200mm</td></tr>
+                            <tr><td class="py-3.5">Extra Large</td><td class="py-3.5 font-mono-tech">600mm &times; 500mm &times; 250mm</td></tr>
+                            <tr><td class="py-3.5">Custom</td><td class="py-3.5 font-mono-tech">Fabricated to drawing</td></tr>
                         </tbody>
                     </table>
                 </div>
 
-                <div class="bg-white p-8 rounded-lg shadow-md">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Technical Specifications</h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start">
-                            <span class="text-orange-600 font-bold mr-3">•</span>
-                            <div>
-                                <strong class="text-gray-900">Material Options:</strong>
-                                <p class="text-gray-700">Steel, Aluminum, Stainless Steel, Composite</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-orange-600 font-bold mr-3">•</span>
-                            <div>
-                                <strong class="text-gray-900">Cable Entries:</strong>
-                                <p class="text-gray-700">4 to 12 knockouts (depending on size)</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-orange-600 font-bold mr-3">•</span>
-                            <div>
-                                <strong class="text-gray-900">IP Rating:</strong>
-                                <p class="text-gray-700">IP54 (Standard), IP65/67 (Optional)</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-orange-600 font-bold mr-3">•</span>
-                            <div>
-                                <strong class="text-gray-900">Temperature Range:</strong>
-                                <p class="text-gray-700">-40°C to +85°C</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="text-orange-600 font-bold mr-3">•</span>
-                            <div>
-                                <strong class="text-gray-900">Wall Thickness:</strong>
-                                <p class="text-gray-700">1.5mm - 2.5mm</p>
-                            </div>
-                        </li>
+                <div class="bg-[#F8FAFC] border border-slate-200 rounded p-8 space-y-5">
+                    <h3 class="font-display text-xl font-bold text-[#0F141C]">Technical Specifications</h3>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-[#E05A1E] mt-1"></i><div><strong class="text-[#0F141C] block">Material Options:</strong>GI Steel, Powder Coated MS, Aluminum, SS 304/316</div></li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-[#E05A1E] mt-1"></i><div><strong class="text-[#0F141C] block">Cable Entries:</strong>4 to 12 knockouts (depending on size)</div></li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-[#E05A1E] mt-1"></i><div><strong class="text-[#0F141C] block">IP Rating:</strong>IP54 (Standard), IP65/67 (Optional)</div></li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-[#E05A1E] mt-1"></i><div><strong class="text-[#0F141C] block">Temperature Range:</strong>-40°C to +85°C</div></li>
                     </ul>
                 </div>
             </div>
-
-            <!-- Types of Junction Boxes -->
-            <div class="bg-white p-8 rounded-lg shadow-md">
-                <h3 class="text-2xl font-bold text-gray-900 mb-6">Types of Junction Boxes</h3>
-                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="border-l-4 border-orange-600 pl-6">
-                        <h4 class="font-bold text-gray-900 mb-2">Straight Through</h4>
-                        <p class="text-gray-700 text-sm">Direct cable pass-through with side entries</p>
-                    </div>
-                    <div class="border-l-4 border-orange-600 pl-6">
-                        <h4 class="font-bold text-gray-900 mb-2">Corner/Bend Type</h4>
-                        <p class="text-gray-700 text-sm">90-degree direction changes</p>
-                    </div>
-                    <div class="border-l-4 border-orange-600 pl-6">
-                        <h4 class="font-bold text-gray-900 mb-2">Distribution Box</h4>
-                        <p class="text-gray-700 text-sm">Multiple cable branching points</p>
-                    </div>
-                    <div class="border-l-4 border-orange-600 pl-6">
-                        <h4 class="font-bold text-gray-900 mb-2">Termination Box</h4>
-                        <p class="text-gray-700 text-sm">Cable ending and terminal connections</p>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- Applications -->
-    <section class="py-16 bg-white">
+    <section class="py-20 bg-[#F3F5F8]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-gray-900 mb-12">Applications</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">⚡ Power Distribution</h3>
-                    <p class="text-gray-700">Main and sub-distribution electrical panels</p>
-                </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">🔌 Control Systems</h3>
-                    <p class="text-gray-700">PLC and automation equipment connections</p>
-                </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">📡 Telecom Networks</h3>
-                    <p class="text-gray-700">Signal distribution and cable branching</p>
-                </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">🏭 Manufacturing Plants</h3>
-                    <p class="text-gray-700">Machine and equipment wiring junctions</p>
-                </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">🚗 Automotive</h3>
-                    <p class="text-gray-700">Assembly line and equipment connections</p>
-                </div>
-                <div class="bg-gradient-to-br from-orange-50 to-amber-50 p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">🌉 Infrastructure</h3>
-                    <p class="text-gray-700">Building and bridge cable management</p>
-                </div>
+            <h2 class="font-display text-2xl font-bold text-[#0F141C] mb-8">Product Gallery</h2>
+            <div class="grid sm:grid-cols-3 gap-5">
+                <img src="images/junction-box1.jpg" alt="Junction Box 1" class="rounded h-60 w-full object-cover border border-slate-200 hover:scale-[1.02] transition-transform duration-300">
+                <img src="images/junction-box2.jpg" alt="Junction Box 2" class="rounded h-60 w-full object-cover border border-slate-200 hover:scale-[1.02] transition-transform duration-300">
+                <img src="images/junction-box3.jpg" alt="Junction Box 3" class="rounded h-60 w-full object-cover border border-slate-200 hover:scale-[1.02] transition-transform duration-300">
             </div>
         </div>
     </section>
 
-    <!-- Features Comparison -->
-    <section class="py-16 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold text-gray-900 mb-12">Material Comparison</h2>
-            <div class="overflow-x-auto">
-                <table class="w-full bg-white rounded-lg shadow-md">
-                    <thead class="bg-orange-50">
-                        <tr>
-                            <th class="px-6 py-4 text-left font-semibold text-gray-900">Feature</th>
-                            <th class="px-6 py-4 text-left font-semibold text-gray-900">Steel</th>
-                            <th class="px-6 py-4 text-left font-semibold text-gray-900">Aluminum</th>
-                            <th class="px-6 py-4 text-left font-semibold text-gray-900">Stainless</th>
-                            <th class="px-6 py-4 text-left font-semibold text-gray-900">Composite</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-gray-200">
-                        <tr>
-                            <td class="px-6 py-4 text-gray-700 font-semibold">Strength</td>
-                            <td class="px-6 py-4 text-gray-700">⭐⭐⭐⭐⭐</td>
-                            <td class="px-6 py-4 text-gray-700">⭐⭐⭐⭐</td>
-                            <td class="px-6 py-4 text-gray-700">⭐⭐⭐⭐⭐</td>
-                            <td class="px-6 py-4 text-gray-700">⭐⭐⭐</td>
-                        </tr>
-                        <tr>
-                            <td class="px-6 py-4 text-gray-700 font-semibold">Weight</td>
-                            <td class="px-6 py-4 text-gray-700">Heavy</td>
-                            <td class="px-6 py-4 text-gray-700">Light</td>
-                            <td class="px-6 py-4 text-gray-700">Medium</td>
-                            <td class="px-6 py-4 text-gray-700">Very Light</td>
-                        </tr>
-                        <tr>
-                            <td class="px-6 py-4 text-gray-700 font-semibold">Corrosion Resistant</td>
-                            <td class="px-6 py-4 text-gray-700">Good (Galv.)</td>
-                            <td class="px-6 py-4 text-gray-700">Excellent</td>
-                            <td class="px-6 py-4 text-gray-700">Excellent</td>
-                            <td class="px-6 py-4 text-gray-700">Excellent</td>
-                        </tr>
-                        <tr>
-                            <td class="px-6 py-4 text-gray-700 font-semibold">Cost</td>
-                            <td class="px-6 py-4 text-gray-700">Low</td>
-                            <td class="px-6 py-4 text-gray-700">Medium</td>
-                            <td class="px-6 py-4 text-gray-700">High</td>
-                            <td class="px-6 py-4 text-gray-700">Medium</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="py-16 bg-gradient-to-r from-orange-600 to-amber-700 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-4xl font-bold mb-6">Secure Your Cable Connections</h2>
-            <p class="text-xl mb-8 opacity-90">Choose from standard or custom junction box solutions</p>
-            <a href="index.html#contact" class="bg-white text-orange-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition inline-block">
-                Request a Custom Quote
-            </a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-3 gap-8 mb-8">
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Akshara Cable Trays</h3>
-                    <p class="text-gray-400">Premium cable management solutions for industries worldwide.</p>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
-                        <li><a href="index.html#products" class="hover:text-white transition">Products</a></li>
-                        <li><a href="index.html#about" class="hover:text-white transition">About</a></li>
-                        <li><a href="index.html#contact" class="hover:text-white transition">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Contact</h3>
-                    <p class="text-gray-400">Email: <a href="mailto:aksharacabletrays@gmail.com" class="hover:text-white">aksharacabletrays@gmail.com</a></p>
-                    <p class="text-gray-400">Email: <a href="mailto:sahithakshara@gmail.com" class="hover:text-white">sahithakshara@gmail.com</a></p>
-                    <p class="text-gray-400">Phone: +91 9133883496 / +91 9392408589</p>
-                    <p class="text-gray-400">Address: Plot No: 382,382, S.V.C.I.A, SVGIE, Hyderabad, Medchal‑500055</p>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
-                <p>&copy; 2026 Akshara Cable Trays. All rights reserved.</p>
-            </div>
-        </div>
+    <footer class="bg-[#0F141C] text-slate-400 border-t border-white/10 py-10 text-center text-xs">
+        <p>&copy; 2026 Akshara Cable Trays &bull; <a href="index.html" class="text-[#E05A1E] hover:underline">Back to Home</a></p>
     </footer>
 
-    <!-- WhatsApp floating button -->
-    <a href="https://wa.me/919133883496?text=Hi" target="_blank" class="fixed bottom-4 right-4 bg-green-500 hover:bg-green-600 p-3 rounded-full shadow-lg z-50" aria-label="Chat on WhatsApp">
-        <img src="images/whatsapp.png" alt="WhatsApp" class="w-6 h-6">
+    <a href="https://wa.me/919133883496?text=Hi" target="_blank" class="whatsapp-pulse fixed bottom-5 right-5 bg-green-500 hover:bg-green-400 p-3.5 rounded-full shadow-2xl z-50 transition-transform hover:scale-110" aria-label="Chat on WhatsApp">
+        <img src="images/whatsapp.png" alt="WhatsApp" class="w-7 h-7">
     </a>
-
-    <script src="script.js"></script>
 </body>
 </html>
